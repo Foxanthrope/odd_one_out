@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "app.foxanthrope.odd_one_out",
+  "name": "Odd One Out",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "Four party games where one player is not like the others: Impostor, Undercover, Spy and Wink Murder.",
+  "author": "Foxanthrope",
+  "heap_size_kib": 256
+}

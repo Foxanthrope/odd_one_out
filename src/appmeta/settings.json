@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "players": {
+      "type": "string",
+      "label": "Player names, separated by commas (optional)",
+      "default": "",
+      "max_length": 200
+    },
+    "language": {
+      "type": "enum",
+      "label": "Language",
+      "default": "en",
+      "options": [
+        {
+          "value": "en",
+          "label": "English"
+        },
+        {
+          "value": "fr",
+          "label": "Francais"
+        },
+        {
+          "value": "es",
+          "label": "Espanol"
+        },
+        {
+          "value": "de",
+          "label": "Deutsch"
+        },
+        {
+          "value": "it",
+          "label": "Italiano"
+        }
+      ]
+    },
+    "impostor_hint": {
+      "type": "boolean",
+      "label": "Impostor: show the word's theme to the impostor",
+      "default": true
+    },
+    "undercover_white": {
+      "type": "boolean",
+      "label": "Undercover: add a Mr White from 5 players",
+      "default": true
+    },
+    "spy_minutes": {
+      "type": "enum",
+      "label": "Spy: round length",
+      "default": "8",
+      "options": [
+        {
+          "value": "5",
+          "label": "5 minutes"
+        },
+        {
+          "value": "8",
+          "label": "8 minutes"
+        },
+        {
+          "value": "10",
+          "label": "10 minutes"
+        }
+      ]
+    }
+  }
+}
